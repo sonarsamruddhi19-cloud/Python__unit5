@@ -1,5 +1,5 @@
 # Technical Documentation & User Manual - Unit 5 Analytics Dashboard
-Sanjivani University | Om Dahale
+Sanjivani University | Samruddhi Sonar
 
 ## Technical Overview
 * **Pandas**: Data loading, missing value imputation, clipping, grouping, aggregation, sorting, and exporting `cleaned_dataset.csv`.
